@@ -186,3 +186,33 @@
   .co-wordmark { height: 16px; width: auto; display: block; margin: 3px 0; }
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .co-wordmark { filter: invert(1) hue-rotate(180deg); } }
   :root[data-theme="dark"] .co-wordmark { filter: invert(1) hue-rotate(180deg); }
+  /* CliftonStrengths */
+  .strengths { list-style: none; margin: 0; padding: 0; }
+  .strength { display: flex; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); }
+  .strength:first-child { border-top: 0; padding-top: 0; }
+  .s-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 15px; background: var(--surface); border: 1px solid var(--line); color: var(--text); }
+  .strength h3 { font-size: 17px; font-weight: 700; margin: 2px 0 4px; }
+  .strength p { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+  .domain { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+  :root { --exec: #8a5fb0; --infl: #d4874a; --rel: #4f79c4; --strat: #4f9a72; }
+  .d-exec { --dc: var(--exec); } .d-infl { --dc: var(--infl); } .d-rel { --dc: var(--rel); } .d-strat { --dc: var(--strat); }
+  .domain { color: #fff; background: var(--dc); }
+  .strengths-note { margin: 24px 0 12px; font-size: 15px; color: var(--muted); max-width: 620px; }
+  .strengths-note b { color: var(--text); }
+  .domains { display: flex; flex-wrap: wrap; gap: 8px; }
+  /* Strengths card + strip */
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  .card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .card-head h2 { margin: 0; }
+  .card-meta { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--faint); }
+  .card-meta a:hover { color: var(--accent); }
+  .strip { display: grid; grid-template-columns: repeat(34, 1fr); gap: 3px; margin-bottom: 24px; }
+  .sq { align-self: end; aspect-ratio: 1 / 1.6; border-radius: 3px; background: var(--dc); opacity: .28; }
+  .sq.top { opacity: 1; aspect-ratio: 1 / 2; align-self: end; }
+  .card .strength { border-top-color: var(--line); }
+  @media (max-width: 640px) { .card { padding: 18px 16px; } .strip { gap: 2px; } }
+  .strength h3 { display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .strength .domain { vertical-align: middle; }
+  .strength p { margin-top: 6px; }
+  .card .s-num { background: transparent; border: 0; width: 20px; font-weight: 500; color: var(--faint); place-items: start center; padding-top: 3px; }
+  .list a.featured { font-weight: 700; color: var(--text); }
